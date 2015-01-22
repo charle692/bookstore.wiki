@@ -14,6 +14,9 @@ It is by no means complete, features will be added and dropped as seen fit.
 - Contact view
 - Help view
 
-## Others
-- Paypal integration
-- Integrate automatic book metadata retrieving and caching
+## Gems and 3rd party APIs
+- Paypal 
+- openlibrary //Might not be suitable depending on the book types
+
+## Active Record
+- Add necessary attributes to the book table
