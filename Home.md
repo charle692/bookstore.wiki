@@ -9,7 +9,7 @@ It is by no means complete, features will be added and dropped as seen fit.
 - Remove book
 - View all books
 - Checkout cart view
-- login view
+- login view heroku run console
 - About view
 - Contact view
 - Help view
