@@ -4,15 +4,16 @@ This is a list of features that will need to be done before deployment.
 It is by no means complete, features will be added and dropped as seen fit. 
 
 ## Views
-- Add a book
-- Modify book
-- Remove book
-- View all books
+- Add a book - Complete, Might need to add more fields. 
+- Modify book - Complete, Might need to add more fields.
+- Remove book - Complete. 
+- View all books - Complete. 
 - Checkout cart view
-- login view heroku run console
-- About view
+- login view - Complete
+- About view 
 - Contact view
 - Help view
+- Might need to add the Czech language
 
 ## Gems and 3rd party APIs
 - Paypal 
@@ -20,3 +21,6 @@ It is by no means complete, features will be added and dropped as seen fit.
 
 ## Active Record
 - Add necessary attributes to the book table
+
+## Styling
+- Styling needed for all of the views
