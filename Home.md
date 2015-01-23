@@ -10,8 +10,6 @@ It is by no means complete, features will be added and dropped as seen fit.
 - View all books - Complete. 
 - Checkout cart view
 - login view - Complete
-- About view 
-- Contact view
 - Help view
 - Might need to add the Czech language
 
