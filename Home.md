@@ -14,8 +14,10 @@ It is by no means complete, features will be added and dropped as seen fit.
 - Might need to add the Czech language
 
 ## Gems and 3rd party APIs
-- Paypal 
-- openlibrary //Might not be suitable depending on the book types
+- Paypal or Stipe not decided yet
+- LibraryThing for covers
+- ISBNdb for book information
+
 
 ## Active Record
 - Add necessary attributes to the book table
